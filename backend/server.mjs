@@ -192,7 +192,7 @@ app.get("/api/docker-status", async (req, res) => {
     // Look for the specific container name
     const targetContainer = containers.find(container => {
       const containerNames = container.Names.join(' ');
-      return containerNames.includes('adoring_brown') || containerNames.includes('/adoring_brown');
+      return containerNames.includes('ci-cd-app') || containerNames.includes('/ci-cd-app');
     });
     
     const dockerSystemInfo = await docker.info();
@@ -218,7 +218,7 @@ app.get("/api/docker-status", async (req, res) => {
     } else {
       res.status(200).json({ 
         running: false, 
-        status: 'Container "adoring_brown" not found',
+        status: 'Container "ci-cd-app" not found',
         availableContainers: containers.map(c => ({
           name: c.Names[0],
           image: c.Image,

@@ -5,11 +5,11 @@ import { motion } from "framer-motion";
 
 const QuickActions = () => {
     const openGitRepo = () => {
-        window.open("https://github.com/KoushikSagarr/ci-cd-pipeline", "_blank");
+        window.open("https://github.com/sriman2005/ci-cd-pipeline", "_blank");
     };
 
     const openJenkins = () => {
-        window.open("http://localhost:8080/job/ci-cd-pipeline/", "_blank");
+        window.open("http://localhost:9090/job/ci-cd-pipeline/", "_blank");
     };
 
     return (
